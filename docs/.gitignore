@@ -1,0 +1,5 @@
+.lake
+doc-data
+api-docs.*
+doc-manifest.json
+/doc
